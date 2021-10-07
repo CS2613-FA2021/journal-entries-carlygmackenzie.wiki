@@ -1,4 +1,4 @@
 Welcome to the journal-entries-carlygmackenzie wiki!
 
-[JavaScript]()
+[JavaScript](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/_new)
 
