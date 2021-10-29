@@ -1,6 +1,6 @@
 <!--- Journal Entry Week 1 -->
 
-**Introduction**
+[Introduction](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/JavaScript)
 
 JavaScript is a lightweight programming language, meaning it is meant to be easy to implement and have syntax that is not difficult to implement.
 
