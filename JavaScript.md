@@ -8,6 +8,9 @@
 
 [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Under-The-Hood)
 
+**References**
+
+https://www.w3schools.com/js/js_functions.asp
 
 
 *Values in JavaScript*
