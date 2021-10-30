@@ -2,7 +2,7 @@
 
 [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Introduction)
 
-[Data Structures and Libraries]
+[Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Data-Structures-and-Libraries)
 
 [Supported Paradigms]
 
