@@ -23,6 +23,36 @@
 
 **Objects**
 
+* JavaScript is unique in that there are multiple ways to declare objects.
+* The first method is called an object literal. It can be used to immediately create an object without creating a new class.
+    * Example:
+    ```
+    var student = {
+        name:   'John'
+        age:    '20'
+        school: 'UNB'
+    ```
+* Another way to create objects, which is similar to Java, is to create a class for the object.
+* JavaScript has constructor methods inside of classes like Java, except JavaScript requires the method to be named "constructor".
+* Example:
+```
+class Person {
+    constructor(name, age, school){
+         this.name = name;
+         this.age = age;
+         this.school = school;
+    }
+    
+    getAge(){
+         return this.age;
+    }
+}
+```
+* Then, to create the object you can use the "new" keyword:
+```
+var p1 = new Person("John", 20, "UNB");
+```
+
 **Printing**
 
 * To print to the terminal in JavaScript you have to use console.log(). This function automatically skips to a new line each time it is called, but if you want to print multiple values on one line, you can do it by separating the values with commas.
@@ -45,7 +75,19 @@ function myFunction(p1, p2) {
     // This function returns the sum of p1 and p2
 }
 ```
-* Functions declared within an object do not need the function keyword.
+* Functions declared within an object do not need the function keyword. Instead they can just use the method name, like seen above in the class example.
+
+**Comments**
+
+* Comments in JavaScript are the same as in Java:
+```
+// this is a single line comment
+
+/**
+This is a
+multi-line comment
+*/
+```
 
 
 
