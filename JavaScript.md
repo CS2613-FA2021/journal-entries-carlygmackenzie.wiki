@@ -1,8 +1,14 @@
 <!--- Journal Entry Week 1 -->
 
-[Introduction](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Introduction)
+[Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Introduction)
 
-JavaScript is a lightweight programming language, meaning it is meant to be easy to implement and have syntax that is not difficult to implement.
+[Data Structures and Libraries]
+
+[Supported Paradigms]
+
+[Under The Hood]
+
+
 
 *Values in JavaScript*
 
