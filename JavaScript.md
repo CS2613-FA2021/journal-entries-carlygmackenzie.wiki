@@ -1,6 +1,6 @@
 <!--- Journal Entry Week 1 -->
 
-[Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Introduction)
+[Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Syntax-and-Semantics)
 
 [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Data-Structures-and-Libraries)
 
