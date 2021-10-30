@@ -6,7 +6,7 @@
 
 [Supported Paradigms](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Supported-Paradigms)
 
-[Under The Hood]
+[Under The Hood](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Under-The-Hood)
 
 
 
