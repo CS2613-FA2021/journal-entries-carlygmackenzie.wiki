@@ -4,7 +4,7 @@
 
 [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Data-Structures-and-Libraries)
 
-[Supported Paradigms]
+[Supported Paradigms](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Supported-Paradigms)
 
 [Under The Hood]
 
