@@ -8,7 +8,7 @@
 
 [Under The Hood](https://github.com/CS2613-FA2021/journal-entries-carlygmackenzie/wiki/Under-The-Hood)
 
-**References**
+**References:**
 
 https://eloquentjavascript.net/04_data.html
 
