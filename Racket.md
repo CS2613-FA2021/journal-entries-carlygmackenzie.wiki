@@ -6,7 +6,8 @@
 
 # Data Structures and Libraries
 ## Numbers
-* Racket supports all different types of numbers
+* Racket supports all different types of numbers:
+
 * Integers are written as expected
   * ex. 12, 35, 9999999
 * Binary numbers are written as 'b' followed by the binary number
