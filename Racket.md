@@ -36,7 +36,6 @@
   * ```
     (+ 8 7) ;output = 15
     ```
-  * The output of this function is still 15
 * The following is a list of many other predefined functions in Racket and how they are formatted:
   * ```
     (- 12 5) = 7 ;subtracts 7 from 12
