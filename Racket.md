@@ -61,6 +61,18 @@
 * The value 'true' is represented by `#t`
 * The value 'false' is represented by `#f`
 
+## Pairs and Lists
+
+* A pair contains exactly two values
+* There are two procedures that are very useful with pairs in Racket:
+  * car - returns the first value of a pair
+  * cdr - returns the second value of a pair
+  * example:
+    ```
+    
+    ```
+  
+
 # Supported Paradigms
 
 # Under the Hood
