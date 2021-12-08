@@ -1,4 +1,5 @@
 # Syntax and Semantics
+
 ## Variables
 
 * All variables in MatLab are stored as matrices. If a variable is only one value, it is stored in a 1x1 matrix.
@@ -11,8 +12,33 @@ y = 'c';
 z = "school";
 w = 3.25;
 ```
-## Operators
+## Operators ([source](https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html))
 
+### Arithmetic Operators
+
+* `+` addition
+* `-` subtraction
+* `.*` element-wise multiplication
+* `*` matrix multiplication
+* `./` element-wise right division
+* `\` matrix left division
+* `.^` element-wise power
+* `^` matrix power
+* `.'` transpose
+* `'` complex conjugate transpose
+    
+### Relational Operators
+
+* `==` equal to
+* `~=` not equal to
+* `>` greater than
+* `<=` less then or equal to
+
+### Logical Operators
+
+* `&` logical AND
+* `|` logical OR
+* `~` logical NOT
 
 ## Printing
 
@@ -253,12 +279,30 @@ disp(sum);
 
 * This is a unique feature about MatLab. Whereas in other languages you would get an error for trying to declare a char variable with more than one character, MatLab instead turns it into an array of characters.
 
-## Structures
-
-
-
 # Supported Paradigms
 
+## Object-Oriented Programming ([source](https://www.mathworks.com/products/matlab/object-oriented-programming.html))
+
+* Object-oriented programming allows you to define objects that combine data together with method to operate on the data. 
+* In MatLab, you can create objects that model behaviour of real world objects.
+* Objects in MatLab can be created using the `classdef` keyword.
+* See [here](https://www.mathworks.com/products/matlab/object-oriented-programming.html) for more information on how to do use object-oriented programming in MatLab.
+
+## Functional Programming
+
+* MatLab also supports the use of functional programming, which is a method that is about building functions for immutable variables, the opposite of object-oriented programming, in which the functions are mostly fixed but it is the variables that are changing. ([source](https://towardsdatascience.com/why-developers-are-falling-in-love-with-functional-programming-13514df4048e))
+* Functional programming is really beneficial for things like data analysis and machine learning. ([source](https://towardsdatascience.com/why-developers-are-falling-in-love-with-functional-programming-13514df4048e))
+* Functional programming can be done in MatLab using anonymous functions, which are also used a lot in Racket. ([source](https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/39735/versions/4/previews/html/functional_programming_examples.html))
+
+## Procedural Programming
+
+* Procedural programming is a paradigm with the fundamental idea of it being that the program is a sequence of instructions to be executed. ([source](https://deepsource.io/glossary/procedural-programming/))
+
+## Imperative Programming
+
+* Imperative Programming is the oldest programming paradigm. ([source](https://www.ionos.ca/digitalguide/websites/web-development/imperative-programming/)) 
+* This paradigm is similar to procedural programming, in that there is a clear sequence of instructions. ([source](https://www.ionos.ca/digitalguide/websites/web-development/imperative-programming/))
+* In fact, procedural programming is actually considered to be a branch of imperative programming. ([source](https://www.ionos.ca/digitalguide/websites/web-development/imperative-programming/))
 
 # Under the Hood
 
@@ -314,3 +358,9 @@ https://www.mathworks.com/help/matlab/ref/for.html
 https://www.mathworks.com/help/matlab/ref/while.html
 https://www.mathworks.com/help/matlab/ref/function.html
 https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html
+https://www.mathworks.com/products/matlab/object-oriented-programming.html
+https://towardsdatascience.com/why-developers-are-falling-in-love-with-functional-programming-13514df4048e
+https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/39735/versions/4/previews/html/functional_programming_examples.html
+https://deepsource.io/glossary/procedural-programming/
+https://www.ionos.ca/digitalguide/websites/web-development/imperative-programming/
+https://www.mathworks.com/help/matlab/matlab_prog/matlab-operators-and-special-characters.html
